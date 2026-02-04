@@ -1,0 +1,9 @@
+<div class="book-badge">${book.badge}</div>
+<div class="book-category">${book.category}</div>
+
+            <div class="book-image-container">
+                <img src="${book.image || './images/default-book.jpg'}" 
+                     alt="${book.nom}" 
+                     class="book-image"
+                     onerror="this.src='./images/default-book.jpg'">
+            </div>

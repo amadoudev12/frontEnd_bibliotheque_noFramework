@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niveaux Scolaires</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .cards-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .card-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 25px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+        }
+
+        .card:nth-child(1) .card-icon {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .card:nth-child(2) .card-icon {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        .card:nth-child(3) .card-icon {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+
+        .card h2 {
+            font-size: 1.8rem;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .card p {
+            color: #666;
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .card-badge {
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-top: 10px;
+        }
+
+        .card:nth-child(1) .card-badge {
+            background: rgba(102, 126, 234, 0.1);
+            color: #667eea;
+        }
+
+        .card:nth-child(2) .card-badge {
+            background: rgba(245, 87, 108, 0.1);
+            color: #f5576c;
+        }
+
+        .card:nth-child(3) .card-badge {
+            background: rgba(79, 172, 254, 0.1);
+            color: #4facfe;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+                margin-bottom: 30px;
+            }
+
+            .cards-container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .card {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Choisissez votre niveau scolaire</h1>
+        
+        <div class="cards-container">
+            <!-- Card Primaire -->
+            <div class="card">
+                <div class="card-icon">📚</div>
+                <h2>Primaire</h2>
+                <p>Du CP au CM2, découvrez les fondamentaux de l'apprentissage et développez vos connaissances de base.</p>
+                <span class="card-badge">6 à 11 ans</span>
+            </div>
+
+            <!-- Card Collège -->
+            <div class="card">
+                <div class="card-icon">🎓</div>
+                <h2>Collège</h2>
+                <p>De la 6ème à la 3ème, approfondissez vos connaissances et préparez-vous pour le brevet.</p>
+                <span class="card-badge">11 à 15 ans</span>
+            </div>
+
+            <!-- Card Lycée -->
+            <div class="card">
+                <div class="card-icon">🎯</div>
+                <h2>Lycée</h2>
+                <p>De la seconde à la terminale, spécialisez-vous et préparez votre avenir avec le baccalauréat.</p>
+                <span class="card-badge">15 à 18 ans</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

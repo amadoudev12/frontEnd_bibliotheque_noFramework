@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Librairie Premium - Catalogue</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="./js/script.js" defer></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">Super<span>Nova</span></div>
+            <div class="auth-section" id="authSection">
+                <button class="login-button">
+                    <span>👤</span>
+                    <a href="./login.html"> <span>Connexion</span></a>
+                </button>
+            </div>
+            <button class="cart-button" onclick="toggleCart()">
+                <span>🛒</span>
+                <span>Panier</span>
+                <span class="cart-badge" id="cartBadge">0</span>
+            </button>
+        </div>
+    </header>
+
+        <div class="container">
+        <h1>Choisissez le niveau scolaire</h1>
+        <p class="subtitle">Sélectionnez votre niveau pour découvrir nos livres et fournitures</p>
+
+        <div class="cards-grid">
+            <!-- Primaire -->
+            <a href="./books/primaire.html">
+                <div class="card primaire" onclick="goToLevel('primaire')">
+                    <div class="card-icon">📚</div>
+                    <h2 class="card-title">Primaire</h2>
+                    <p class="card-description">Les fondamentaux de l'apprentissage</p>
+                    <div class="card-classes">
+                        <span class="class-badge">CP</span>
+                        <span class="class-badge">CE1</span>
+                        <span class="class-badge">CE2</span>
+                        <span class="class-badge">CM1</span>
+                        <span class="class-badge">CM2</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Collège -->
+            <a href="./books/college.html">
+                <div class="card college" onclick="goToLevel('college')">
+                    <div class="card-icon">🎒</div>
+                    <h2 class="card-title">Collège</h2>
+                    <p class="card-description">Développement et approfondissement</p>
+                    <div class="card-classes">
+                        <span class="class-badge">6ème</span>
+                        <span class="class-badge">5ème</span>
+                        <span class="class-badge">4ème</span>
+                        <span class="class-badge">3ème</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Lycée -->
+            <a href="./books/lycee.html">
+                <div class="card lycee" onclick="goToLevel('lycee')">
+                    <div class="card-icon">🎓</div>
+                    <h2 class="card-title">Lycée</h2>
+                    <p class="card-description">Préparation aux études supérieures</p>
+                    <div class="card-classes">
+                        <span class="class-badge">2nde</span>
+                        <span class="class-badge">1ère</span>
+                        <span class="class-badge">Terminale</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion des Commandes</title>
+    <link rel="stylesheet" href="../css/commande.css">
+    <script src="../js/commande.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 2L3 8v13a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8l-6-6H9z"/>
+                <path d="M9 2v6h6"/>
+            </svg>
+            Gestion des Commandes
+        </h1>
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-value" id="totalCommandes">0</div>
+                <div class="stat-label">Commandes</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value" id="totalRevenu">0 FCFA</div>
+                <div class="stat-label">Revenu total</div>
+            </div>
+        </div>
+    </header>
+
+    <div class="error" id="errorMessage"></div>
+
+    <div class="filters">
+        <div class="filter-group search-box">
+            <label>Recherche</label>
+            <input type="text" id="searchInput" placeholder="Rechercher par ID ou email...">
+        </div>
+        <div class="filter-group">
+            <label>Statut</label>
+            <select id="filterStatus">
+                <option value="">Tous</option>
+                <option value="en-attente">En attente</option>
+                <option value="validee">Validée</option>
+                <option value="livree">Livrée</option>
+            </select>
+        </div>
+        <div class="filter-group">
+            <label>Trier par</label>
+            <select id="sortBy">
+                <option value="date-desc">Date (récent)</option>
+                <option value="date-asc">Date (ancien)</option>
+                <option value="total-desc">Total (élevé)</option>
+                <option value="total-asc">Total (faible)</option>
+            </select>
+        </div>
+        <button onclick="loadCommandes()" style="align-self: flex-end;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21.5 2v6h-6M2.5 22v-6h6M2 11.5a10 10 0 0 1 18.8-4.3M22 12.5a10 10 0 0 1-18.8 4.2"/>
+            </svg>
+            Actualiser
+        </button>
+    </div>
+
+    <div id="commandesList">
+        <div class="loading">
+            <div class="spinner"></div>
+            <p>Chargement des commandes...</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

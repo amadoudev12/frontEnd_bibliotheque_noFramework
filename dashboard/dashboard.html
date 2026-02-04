@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de Bord</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <script type="module" src="../js/dashboard.js" defer></script>
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">📊 Dashboard</div>
+        <div class="menu-item active">
+            <span>Accueil</span>
+        </div>
+        <a href="./commandes.html" >
+            <div class="menu-item">
+                <span style="color: white;">commandes</span>
+            </div>
+        </a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Header -->
+        <div class="header">
+            <h1>Tableau de Bord</h1>
+            <div class="user-info">
+                <div>
+                    <div class="nom-admin" style="font-weight: 600;">Jean Dupont</div>
+                    <div style="font-size: 0.85rem; color: #666;">Administrateur</div>
+                </div>
+                <div class="user-avatar">JD</div>
+            </div>
+        </div>
+
+        <!-- Stats Cards -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon">👥</div>
+                </div>
+                <div class="stat-title">Utilisateurs</div>
+                <div class="stat-value"></div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon">💰</div>
+                </div>
+                <div class="stat-title">Revenus</div>
+                <div class="stat-value revenus" ></div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon">📦</div>
+                </div>
+                <div class="stat-title">Commandes</div>
+                <div class="stat-value commandes"></div>
+            </div>
+
+            <!-- <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon">⭐</div>
+                </div>
+                <div class="stat-title">Satisfaction</div>
+                <div class="stat-value">96%</div>
+                <div class="stat-change positive">↑ 2% ce mois</div>
+            </div> -->
+        </div>
+
+        <!-- Recent Activity Table -->
+        <!-- <div class="table-card">
+            <div class="chart-title">Activité récente</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Client</th>
+                        <th>Produit</th>
+                        <th>Montant</th>
+                        <th>Statut</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#1234</td>
+                        <td>Marie Martin</td>
+                        <td>Formation Web</td>
+                        <td>299€</td>
+                        <td><span class="status-badge status-success">Complété</span></td>
+                        <td>29/01/2026</td>
+                    </tr>
+                    <tr>
+                        <td>#1233</td>
+                        <td>Pierre Durant</td>
+                        <td>Consultation</td>
+                        <td>150€</td>
+                        <td><span class="status-badge status-pending">En cours</span></td>
+                        <td>28/01/2026</td>
+                    </tr>
+                    <tr>
+                        <td>#1232</td>
+                        <td>Sophie Leblanc</td>
+                        <td>Pack Premium</td>
+                        <td>499€</td>
+                        <td><span class="status-badge status-success">Complété</span></td>
+                        <td>27/01/2026</td>
+                    </tr>
+                    <tr>
+                        <td>#1231</td>
+                        <td>Luc Bernard</td>
+                        <td>Formation Python</td>
+                        <td>349€</td>
+                        <td><span class="status-badge status-failed">Échoué</span></td>
+                        <td>26/01/2026</td>
+                    </tr>
+                    <tr>
+                        <td>#1230</td>
+                        <td>Emma Dubois</td>
+                        <td>Abonnement Pro</td>
+                        <td>99€</td>
+                        <td><span class="status-badge status-success">Complété</span></td>
+                        <td>25/01/2026</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div> -->
+    </div>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niveaux Scolaires - LibrairiePRO</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Choisissez votre niveau scolaire</h1>
+        <p class="subtitle">Sélectionnez votre niveau pour découvrir nos livres et fournitures</p>
+
+        <div class="cards-grid">
+            <!-- Primaire -->
+            <div class="card primaire" onclick="goToLevel('primaire')">
+                <div class="card-icon">📚</div>
+                <h2 class="card-title">Primaire</h2>
+                <p class="card-description">Les fondamentaux de l'apprentissage</p>
+                <div class="card-classes">
+                    <span class="class-badge">CP</span>
+                    <span class="class-badge">CE1</span>
+                    <span class="class-badge">CE2</span>
+                    <span class="class-badge">CM1</span>
+                    <span class="class-badge">CM2</span>
+                </div>
+            </div>
+
+            <!-- Collège -->
+            <div class="card college" onclick="goToLevel('college')">
+                <div class="card-icon">🎒</div>
+                <h2 class="card-title">Collège</h2>
+                <p class="card-description">Développement et approfondissement</p>
+                <div class="card-classes">
+                    <span class="class-badge">6ème</span>
+                    <span class="class-badge">5ème</span>
+                    <span class="class-badge">4ème</span>
+                    <span class="class-badge">3ème</span>
+                </div>
+            </div>
+
+            <!-- Lycée -->
+            <div class="card lycee" onclick="goToLevel('lycee')">
+                <div class="card-icon">🎓</div>
+                <h2 class="card-title">Lycée</h2>
+                <p class="card-description">Préparation aux études supérieures</p>
+                <div class="card-classes">
+                    <span class="class-badge">2nde</span>
+                    <span class="class-badge">1ère</span>
+                    <span class="class-badge">Terminale</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function goToLevel(level) {
+            // Vous pouvez rediriger vers une page spécifique
+            alert(`Vous avez sélectionné : ${level}`);
+            // window.location.href = `/${level}.html`;
+        }
+    </script>
+</body>
+</html>
